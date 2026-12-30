@@ -99,4 +99,4 @@ mvn javafx:run
 
 ## 👨‍💻 Autor
 
-**Luiz Felipe** — [LinkedIn](https://www.linkedin.com/in/luiz-felipe-rodrigues-gusm%C3%A3o-5462b234b) · [GitHub](https://github.com/Liipez)
+**Luiz Felipe** — [LinkedIn](https://www.linkedin.com/in/luiz-felipe-rodrigues-gusmao) · [GitHub](https://github.com/Liipez)
