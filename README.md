@@ -52,8 +52,8 @@ src/main/java/br/com/chatia/
 ### 1. Clone o projeto
 
 ```bash
-git clone https://github.com/Liipez/ChatIA-Desktopp.git
-cd ChatIA-Desktopp
+git clone https://github.com/Liipez/HyvexIA-Desktop.git
+cd HyvexIA-Desktop
 ```
 
 ### 2. Configure as variáveis de ambiente
